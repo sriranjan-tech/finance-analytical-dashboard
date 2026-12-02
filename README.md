@@ -1,2 +1,2 @@
 # finance-analytical-dashboard
-Financial Data Analysis Dashboard using Power BI
+Added Finance Analytical Dashboard Power BI project
